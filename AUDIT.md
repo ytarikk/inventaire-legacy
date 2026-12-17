@@ -11,4 +11,6 @@ notes.txt et .depot paraissent inutile au projet, il faudrait soit les documente
 il ya la présence de branches non fusionnées et mortes, il faudrait vérifier test-marc et le supprimer et prévoir un conflit lors de la fusion de arrondi et nouvelle-tva qui modifient la meme ligne de Panier.java
 
 
+# 3
+Si le dépot avait été deja public il aurait fallu réévoquer touts les secrets du .env, et dire toute l'équipe de recloner le dépot afin qu'il ne reste plus de trace de l'ancien historique. 
 
